@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi8/ubi-minimal@sha256:9ef3aff29b55580c605697f5b8ae662b4b03a390adad86110719a4a2c687cfd1
+FROM registry.access.redhat.com/ubi8/ubi-minimal@sha256:2938617094cf1134ec5adba96daf092a12313187a0ae12e635b6105b14f1dad2
 
 
 ARG ocpythonlibver=0.12.1
